@@ -66,8 +66,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
-.env.*
 !.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -160,3 +158,4 @@ apps/api/.windsurf/
 
 apps/api/skills-lock.json
 apps/web/AGENTS.md
+config.bat

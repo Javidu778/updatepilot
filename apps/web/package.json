@@ -5,10 +5,10 @@
   "scripts": {
     "sync:tokens": "node ../../scripts/sync-tokens.mjs",
     "predev": "npm run sync:tokens",
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "prebuild": "npm run sync:tokens",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run"
   },
